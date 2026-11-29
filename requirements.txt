@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+pyqtgraph
+PyQt5
+pygame
+pydub
