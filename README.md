@@ -68,7 +68,11 @@ The repository includes sample files in `Data/`: ECG recordings (`.csv` and `.wa
 
 ## Team/credits
 
-Commit author in the git history: Zoz-HF. Repository owner: Ziyad-HF.
+- Ziyad ElFayoumy ([@Ziyad-HF](https://github.com/Ziyad-HF), formerly Zoz-HF)
+
+## License
+
+The code is released under the MIT License. See [LICENSE](LICENSE). The sample files in `Data/` are not covered by this license, since their original sources are not documented.
 
 ## Contact
 
